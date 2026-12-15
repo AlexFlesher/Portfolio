@@ -1,62 +1,18 @@
-# 🧾 Portfolio Structure Outline
+# Alex Flesher | Portfolio
 
-This is the structure for my personal portfolio. Each section below defines what content will go into the final README or site layout.
+My personal website showcasing my software projects, research, and technical skills as a computer science student at Texas A&M University.
 
----
+## Live Websites
 
-## 1. 🏠 Main Section
+My portfolio is publicly hosted through both GitHub Pages and Texas A&M University.
 
-- Profile image or banner
-- Name and short headline (e.g., "CS Student at Texas A&M")
-- 1–2 sentence introduction
-- Social links (LinkedIn, GitHub, Instagram)
-- Resume / CV download link
+- [GitHub Pages](https://alexflesher.github.io/Portfolio/)
+- [Texas A&M University](https://people.tamu.edu/~alexflesher03/)
 
----
+## Overview
 
-## 2. 👤 About Me
+I built the site with HTML, CSS, and JavaScript. It features a responsive layout, light and dark themes, and an embedded resume with a PDF download.
 
-- Short background and academic focus
-- Personal interests
-- Career goals or interests in tech
-- Optional: fun facts, hobbies
+## Running Locally
 
----
-
-## 3. 🛠️ Current Technologies
-
-- Programming Languages
-- Frameworks / Libraries
-- Tools / Platforms
-- Optional: currently learning / want to explore next
-
----
-
-## 4. 🚀 Projects
-
-For each project:
-- Project screenshot
-- Project name
-- Short description (1–2 lines)
-- Links to:
-  - Live project (if hosted)
-  - Source code (GitHub repo)
-
----
-
-## 5. 💼 Experience
-
-- Work experience (title, company, dates, 1–2 bullet points)
-- Events or achievements (e.g., hackathons, competitions)
-- Volunteer work (if relevant)
-
----
-
-## 6. 📬 Contact Me
-
-- Email address
-- Social media handles (repeated from main section)
-- Optional: contact form or link to one
-
----
-
+Clone the repository and open `index.html` in a browser. No installation or build step is required.
