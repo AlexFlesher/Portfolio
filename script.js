@@ -88,10 +88,9 @@ document.querySelector('.contactEmail').addEventListener('click', () => {
 });
 
 // Startup animation
-window.addEventListener("load", () => {
+function startIntro() {
   const overlay = document.getElementById("introOverlay");
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  overlay.showModal();
+  if (!overlay.open) return;
   const typingText = document.getElementById("typingText");
   const typingContainer = document.querySelector('.typingContainer');
   const messages = [
@@ -101,7 +100,7 @@ window.addEventListener("load", () => {
     "> System ready. Welcome, User!"
   ];
 
-  let skipped = false;
+  let skipped = overlay.dataset.skip === "true";
   let sequenceDone = false;
 
   const delay = (ms) => new Promise(res => setTimeout(res, ms));
@@ -159,7 +158,9 @@ window.addEventListener("load", () => {
   overlay.addEventListener("click", skipToEnd);
   overlay.addEventListener("cancel", skipToEnd);
   runSequence();
-});
+}
+
+startIntro();
 
 
 // Open the PDF directly if the browser does not support modal dialogs.

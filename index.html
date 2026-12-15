@@ -6,7 +6,7 @@
     <title>Alex Flesher | Portfolio</title>
     <meta name="description" content="Alex Flesher, Texas A&amp;M computer science student and undergraduate researcher. Explore my work in full-stack development, computer vision and AI energy measurement.">
     <link rel="stylesheet" href="style.css">
-    <script defer src="script.js"></script>
+    <script defer src="script.js" onerror="document.getElementById('introOverlay')?.close()"></script>
 </head>
 <body>
     <dialog id="introOverlay" aria-label="Portfolio introduction">
@@ -15,6 +15,14 @@
         </div>
         <button class="skipHint" id="skipHint">Click anywhere to skip.</button>
     </dialog>
+    <script>
+        // Cover the page before the browser parses the header or main content.
+        const intro = document.getElementById("introOverlay");
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+            intro.showModal();
+            intro.addEventListener("click", () => intro.dataset.skip = "true", { once: true });
+        }
+    </script>
     <dialog id="resumeDialog" aria-labelledby="resumeTitle">
         <div class="resumeBar">
             <h2 id="resumeTitle">Resume</h2>
